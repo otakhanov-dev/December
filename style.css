@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap');
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 15%,#343a55,#20263b 45%,#151a2a);color:#f5eee8;font-family:'Gowun Dodum',sans-serif}
+main{max-width:740px;min-height:100vh;margin:auto;padding:25px;display:flex;flex-direction:column}
+header,footer{display:flex;justify-content:space-between;color:#aab0c4;font-size:9px;letter-spacing:.18em}
+footer{justify-content:center;text-align:center;margin-top:auto;padding-top:25px}
+#cover,#letter{text-align:center;margin:auto 0;padding:45px 0;animation:fade .9s ease}
+.moon{font-size:75px;color:#f0dfbb;text-shadow:0 0 45px #f5e2bb66;margin-bottom:22px}
+small{font-size:10px;letter-spacing:.2em;color:#d1b99c}
+h1,h2{font-family:'Gowun Batang',serif;font-weight:400;line-height:1.55}
+h1{font-size:clamp(32px,7vw,54px);margin:22px 0}
+h1 em{font-style:normal;color:#e5c69f}
+#cover p{font-size:13px;line-height:2.1;color:#c2c4ce}
+button{font-family:inherit;cursor:pointer}
+#open{margin-top:25px;padding:14px 25px;border:1px solid #b9a88e;border-radius:40px;background:#f8f0e51a;color:#f4e8d7;font-size:12px;transition:.2s}
+#open:hover{background:#f8f0e52b;transform:translateY(-2px)}
+aside{margin-top:26px;font-size:8px;letter-spacing:.2em;color:#8790a8}
+.date{margin-bottom:38px;color:#e6cba9;font-size:11px;letter-spacing:.2em}
+h2{font-size:clamp(29px,6vw,40px);margin:16px 0 25px}
+article{text-align:left;font:14px/2.15 'Gowun Batang',serif;color:#d8d6d6;background:#ffffff08;border:1px solid #ffffff18;padding:clamp(22px,5vw,38px);margin-top:25px;box-shadow:0 15px 50px #080b162e}
+article p{margin:0 0 18px}
+article .gold{color:#f0d2ad;padding-left:14px;border-left:2px solid #c5a77f}
+.sign{display:flex;flex-direction:column;align-items:flex-end;gap:7px;margin:25px 5px;color:#aeb4c5;font-size:10px}
+.sign strong{font:20px 'Gowun Batang',serif;color:#e7c8a4}
+#back{border:0;background:none;color:#b6b9c5;margin-top:20px;font-size:11px}
+[hidden]{display:none!important}
+@keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+@media(max-width:480px){main{padding:21px 18px}#cover,#letter{padding:38px 0}article{font-size:13px;line-height:2.05}}
